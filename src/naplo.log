@@ -1,0 +1,10 @@
+2026-12-22 08:00:01 INFO Alkalmazas elindult
+2026-12-22 08:02:15 WARN Lassu valasz az adatbazistol
+2026-12-22 08:05:40 ERROR Adatbazis kapcsolat megszakadt
+2026-12-22 08:05:45 ERROR Adatbazis kapcsolat megszakadt
+2026-12-22 08:07:10 INFO Felhasznalo belepett
+ez egy hibas sor
+2026-12-22 09:12:33 ERROR Sikertelen bejelentkezes
+2026-12-22 09:15:02 WARN Keves a szabad lemezterulet
+2026-12-22 09:20:48 ERROR Adatbazis kapcsolat megszakadt
+2026-12-22 09:30:00 INFO Mentes elkeszult
